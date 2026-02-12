@@ -1,0 +1,19 @@
+{
+  "name": "像素蓝图大师 (PixelBlueprint Pro)",
+  "short_name": "蓝图大师",
+  "description": "专业级电商主图一比一物理拆解还原工具",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/9376/9376481.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#0f172a",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
